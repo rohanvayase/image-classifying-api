@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual env
+.venv/
+
+# macOS
+.DS_Store
+
+# Env files
+.env
+
+# Data / checkpoints
+data/checkpoints/*
+!data/checkpoints/.gitkeep
+
+# VS Code
+.vscode/
+# Datasets / artifacts
+data/
+!data/checkpoints/
+data/checkpoints/*
+!data/checkpoints/.gitkeep
